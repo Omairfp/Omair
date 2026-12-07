@@ -9,5 +9,6 @@
   },
   "enabledPlugins": {
     "cli-anything@cli-anything": true
-  }
+  },
+  "model": "opus"
 }
